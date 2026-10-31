@@ -1,52 +1,39 @@
 # Hi, I'm Yimin Liu
 
-Undergraduate student exploring the intersection of pharmacy, biological science, protein engineering, and AI agents.
+I'm an undergraduate exploring **AI for Science**, with a focus on protein design, molecular optimization, and human–AI collaboration.
 
-My current focus is building strong foundations in both life science and software engineering. I am especially interested in creating transparent, reproducible tools for scientific workflows rather than treating AI as a black box.
+My background and interests span pharmacy, life science, and computational research. I learn by turning scientific questions into working prototypes, checking them against evidence, and improving both the tools and my understanding of the underlying science.
 
-## Projects
+## Current interests
 
-### EnzyPilot
+- **Protein design and candidate evaluation** — protein structures, binder–target interactions, and how to evaluate candidate rankings across targets.
+- **Molecular optimization** — bringing together literature, docking, molecular dynamics, and property predictions to support research decisions.
+- **Human–AI collaboration** — building tools that help people understand, question, and learn from the work AI agents perform.
 
-A local, CPU-friendly prototype for exploring enzyme and protein engineering workflows.
+## Selected projects
 
-- Parses high-level engineering goals into structured tasks
-- Analyzes PDB structures and relevant residue context
-- Plans candidate mutations and generates readable reports
-- Emphasizes traceability, reproducibility, and modular workflow design
+### [MedChem Human Loop](https://github.com/whlym248/medchem-human-loop)
 
-> EnzyPilot is a learning-oriented engineering demo, not an experimentally validated enzyme design platform.
+A human-guided workflow for molecular optimization. It organizes computational evidence into reviewable reports, records human decisions, and preserves the connection between research rounds.
 
-### Study Planner Agent
+The repository includes evidence review tools, limited local chemical editing, and utilities for running and analyzing prepared molecular dynamics systems. Development is ongoing; individual tools have different levels of validation.
 
-A learning productivity agent and web app prototype designed to turn academic commitments into practical daily plans.
+### [EnzyPilot](https://github.com/whlym248/Enzypilot-demo)
 
-- Course schedule import and deadline tracking
-- Daily study plan generation
-- Personalized study suggestions
-- A simple workflow for keeping plans current as priorities change
+A local enzyme-engineering planning toolkit that uses interpretable structural features to prioritize residue positions for review. It includes traceable reports, design-protocol previews, a literature benchmark, and a Streamlit interface.
 
-## Currently Learning
+It is an exploratory toolkit. Its benchmarks and limitations are documented alongside the code; experimental performance remains unvalidated.
 
-- Python, PyTorch, Git, and collaborative software workflows
-- Structural biology, protein structures, and PDB analysis
-- AlphaFold-related workflows and deep learning for protein modeling
-- AI agents, tool use, and scientific workflow automation
+## How I work
 
-## Tech Stack
+I use AI-assisted development to explore ideas and build tools. I care about understanding why a result should be trusted and making the supporting evidence easy to inspect.
 
-| Area | Tools and topics |
-| --- | --- |
-| Programming | Python, Markdown |
-| Machine learning | PyTorch, deep learning fundamentals |
-| Scientific computing | Protein structure analysis, PDB workflows, computational biology |
-| Engineering | Git, GitHub, command-line tools, reproducible pipelines |
-| Agents | Tool-building, workflow orchestration, structured report generation |
+That means keeping clear records of inputs, methods, decisions, and limitations, and distinguishing software checks, computational results, and experimental validation. Failed hypotheses and negative results are part of what I want to learn from and document.
 
-## What I'm Building Toward
+## Currently learning
 
-I want to grow toward **AI for Science**, with a long-term interest in protein engineering, enzyme design, AIDD/CADD, and computational biology.
+Python and PyTorch · structural biology · protein representation learning · molecular simulation · agent workflows · reproducible research software
 
-For now, I am focused on learning carefully, building reproducible prototypes, and developing the scientific judgment needed to work on meaningful research problems.
+I'm interested in exchanging ideas about AI4S, molecular design, and tools that help people learn while building.
 
-_Learning the biology, building the tools, and connecting the two._
+*Building tools for science, and understanding the science behind them.*
